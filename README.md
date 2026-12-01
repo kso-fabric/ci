@@ -10,7 +10,7 @@
   - Require a pull request before merging
   - Require status checks to pass
     - Require branches to be up to date before merging
-    - Add checks -> `validate`
+    - Add checks -> `validate / validate` (wait for run and then add suggestion, do not add manually)
   - Block force pushes
 
 ## Usage
@@ -48,4 +48,12 @@ permissions:
 jobs:
   release:
     uses: kso-fabric/ci/.github/workflows/maven-release.yml@v1
+```
+
+Add this for skipping deployment of a module:
+
+```xml
+<properties>
+    <maven.deploy.skip>true</maven.deploy.skip>
+</properties>
 ```
