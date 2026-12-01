@@ -34,10 +34,10 @@ Other values:
 | Property | Value |
 | --- | --- |
 | Project version	| Root POM project.version |
-| Release tag | v<version> |
-| Maven repository | https://maven.pkg.github.com/<repository> |
-| Docker image | ghcr.io/<repository> |
-| Docker version tag | v<version> |
+| Release tag | `v<version>` |
+| Maven repository | `https://maven.pkg.github.com/<repository>` |
+| Docker image | `ghcr.io/<repository>`|
+| Docker version tag | `v<version> `|
 | Docker latest tag | latest |
 | Release branch | main |
 | Java distribution | temurin |
