@@ -36,7 +36,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: kso-fabric/ci
-          ref: v1.1.0
+          ref: v1.2.0
           path: .fabric-ci
           persist-credentials: false
 
