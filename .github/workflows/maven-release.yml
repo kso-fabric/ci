@@ -19,9 +19,17 @@ on:
         type: boolean
         default: false
 
+      refresh-documentation:
+        type: boolean
+        default: false
+
       docker-platforms:
         type: string
         default: 'linux/amd64,linux/arm64'
+
+    secrets:
+      DOCS_DISPATCH_TOKEN:
+        required: false
 
 permissions:
   contents: write
@@ -169,3 +177,10 @@ jobs:
 
           git tag -a "$TAG" "$GITHUB_SHA" -m "Release $TAG"
           git push origin "refs/tags/$TAG"
+
+      - name: Refresh documentation
+        if: steps.release.outputs.publish == 'true' && inputs.publish-maven && inputs.refresh-documentation
+        env:
+          GH_TOKEN: ${{ secrets.DOCS_DISPATCH_TOKEN }}
+        run: |
+          gh workflow run publish.yml --repo kso-fabric/docs --ref main
