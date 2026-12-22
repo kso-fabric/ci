@@ -13,12 +13,28 @@
 
             <repositories>
                 <repository>
+                    <id>central</id>
+                    <url>https://repo.maven.apache.org/maven2</url>
+                    <snapshots>
+                        <enabled>false</enabled>
+                    </snapshots>
+                </repository>
+
+                <repository>
                     <id>github</id>
                     <url>https://maven.pkg.github.com/kso-fabric/*</url>
                 </repository>
             </repositories>
 
             <pluginRepositories>
+                <pluginRepository>
+                    <id>central</id>
+                    <url>https://repo.maven.apache.org/maven2</url>
+                    <snapshots>
+                        <enabled>false</enabled>
+                    </snapshots>
+                </pluginRepository>
+
                 <pluginRepository>
                     <id>github</id>
                     <url>https://maven.pkg.github.com/kso-fabric/*</url>

@@ -17,6 +17,8 @@
     - Add checks -> validate / validate (select the check suggested by GitHub after its first successful run)
   - Block force pushes
 
+> Or import `protect_main.json`
+
 ## Parameters
 
 Default values.
