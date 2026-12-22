@@ -1,14 +1,15 @@
 #!/bin/bash
 
-# Run after push
-
 set -euo pipefail
 
 VERSION="${1:?Usage: release.sh vX.Y.Z}"
 
-git checkout main
-git pull --ff-only
+if [[ "$(git branch --show-current)" != "main" ]]; then
+    echo "Release is allowed only from main"
+    exit 1
+fi
 
+git pull --ff-only
 git tag "$VERSION"
 git tag -f latest
 
