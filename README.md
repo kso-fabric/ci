@@ -1,6 +1,22 @@
 # ci
 
+[![Latest version](https://img.shields.io/github/v/tag/kso-fabric/ci?sort=semver&filter=v%2A.%2A.%2A&include_prereleases=false&label=version&color=b91c1c&style=flat)](https://github.com/kso-fabric/ci/tags) ![CI](https://img.shields.io/badge/CI-GitHub%20Actions-2088ff?style=flat&logo=githubactions&logoColor=white) ![Build](https://img.shields.io/badge/Build-Maven-b91c1c?style=flat&logo=apachemaven&logoColor=white)
+
 > Changes to reusable workflows require a new version tag. Repositories referencing @v1 will not automatically receive changes committed to main.
+
+## CI/CD dashboard
+
+Repositories using the shared Maven workflows on their default branch.
+
+| Repository | Validation | Release | Latest version | CI reference |
+| --- | --- | --- | --- | --- |
+| [Storage](https://github.com/kso-fabric/storage) | [![Validation](https://img.shields.io/github/actions/workflow/status/kso-fabric/storage/validate.yml?event=pull_request&label=validation&style=flat&logo=githubactions&logoColor=white)](https://github.com/kso-fabric/storage/actions/workflows/validate.yml) | [![Release](https://img.shields.io/github/actions/workflow/status/kso-fabric/storage/release.yml?branch=main&label=release&style=flat&logo=githubactions&logoColor=white)](https://github.com/kso-fabric/storage/actions/workflows/release.yml) | [![Latest version](https://img.shields.io/github/v/tag/kso-fabric/storage?sort=semver&filter=v%2A.%2A.%2A&include_prereleases=false&label=version&color=b91c1c&style=flat)](https://github.com/kso-fabric/storage/tags) | [`@v1.1.0`](https://github.com/kso-fabric/ci/tree/v1.1.0) |
+| [Common API](https://github.com/kso-fabric/lib-common-api) | [![Validation](https://img.shields.io/github/actions/workflow/status/kso-fabric/lib-common-api/validate.yml?event=pull_request&label=validation&style=flat&logo=githubactions&logoColor=white)](https://github.com/kso-fabric/lib-common-api/actions/workflows/validate.yml) | [![Release](https://img.shields.io/github/actions/workflow/status/kso-fabric/lib-common-api/release.yml?branch=main&label=release&style=flat&logo=githubactions&logoColor=white)](https://github.com/kso-fabric/lib-common-api/actions/workflows/release.yml) | [![Latest version](https://img.shields.io/github/v/tag/kso-fabric/lib-common-api?sort=semver&filter=v%2A.%2A.%2A&include_prereleases=false&label=version&color=b91c1c&style=flat)](https://github.com/kso-fabric/lib-common-api/tags) | [`@latest`](https://github.com/kso-fabric/ci/tree/latest) |
+| [Common Exceptions](https://github.com/kso-fabric/lib-common-exceptions) | [![Validation](https://img.shields.io/github/actions/workflow/status/kso-fabric/lib-common-exceptions/validate.yml?event=pull_request&label=validation&style=flat&logo=githubactions&logoColor=white)](https://github.com/kso-fabric/lib-common-exceptions/actions/workflows/validate.yml) | [![Release](https://img.shields.io/github/actions/workflow/status/kso-fabric/lib-common-exceptions/release.yml?branch=main&label=release&style=flat&logo=githubactions&logoColor=white)](https://github.com/kso-fabric/lib-common-exceptions/actions/workflows/release.yml) | [![Latest version](https://img.shields.io/github/v/tag/kso-fabric/lib-common-exceptions?sort=semver&filter=v%2A.%2A.%2A&include_prereleases=false&label=version&color=b91c1c&style=flat)](https://github.com/kso-fabric/lib-common-exceptions/tags) | [`@latest`](https://github.com/kso-fabric/ci/tree/latest) |
+| [Service Info](https://github.com/kso-fabric/lib-service-info) | [![Validation](https://img.shields.io/github/actions/workflow/status/kso-fabric/lib-service-info/validate.yml?event=pull_request&label=validation&style=flat&logo=githubactions&logoColor=white)](https://github.com/kso-fabric/lib-service-info/actions/workflows/validate.yml) | [![Release](https://img.shields.io/github/actions/workflow/status/kso-fabric/lib-service-info/release.yml?branch=main&label=release&style=flat&logo=githubactions&logoColor=white)](https://github.com/kso-fabric/lib-service-info/actions/workflows/release.yml) | [![Latest version](https://img.shields.io/github/v/tag/kso-fabric/lib-service-info?sort=semver&filter=v%2A.%2A.%2A&include_prereleases=false&label=version&color=b91c1c&style=flat)](https://github.com/kso-fabric/lib-service-info/tags) | [`@latest`](https://github.com/kso-fabric/ci/tree/latest) |
+
+- Validation shows the latest pull request workflow status; release shows the latest workflow status on `main`.
+- Version badges show the latest stable versioned Git tag. CI references are maintained manually.
 
 ## Branch protection
 
